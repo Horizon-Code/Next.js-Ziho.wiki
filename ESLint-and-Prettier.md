@@ -20,7 +20,7 @@ For that we go to Prettier extension in vscode and install it
 
 Make sure the version with more downloads is installed!
 
-From here in:
+conf:
 * settings.json:
 ```
     "editor.defaultFormatter": "esbenp.prettier-vscode",
