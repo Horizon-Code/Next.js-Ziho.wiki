@@ -69,8 +69,24 @@ In this file we can configure any rule we want. In the example we are telling pr
 }
 ```
 
-To make sure that before commit an archive, the linter and the prettier had been passed, there are several ways. Here we use
-
+To make sure that before commit an archive, the linter and the prettier had been passed, there are several ways. Here we use:
 `npx mrm lint-staged`
+
+To test it for our first commit, an unused variable will be declared
+
+![image](https://user-images.githubusercontent.com/78100436/177220875-752df979-6538-4e11-8d8c-5f4cac43435f.png)
+
+
+If we try to do our commit now
+
+![image](https://user-images.githubusercontent.com/78100436/177220912-238e085d-3062-4640-b42a-3542a075805d.png)
+
+![image](https://user-images.githubusercontent.com/78100436/177220957-bc4ed2d4-cb88-420f-acaa-72dad8d3b83d.png)
+
+Our linter show us the error. 
+
+This type of implementation helps to the consistency of the code, specially with teams.
+
+
 
 
