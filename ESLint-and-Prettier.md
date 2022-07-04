@@ -3,9 +3,14 @@
 
 `npx eslint --init`
 
-check the dependencie is installed in the package.json
+check the dependency is installed in the package.json:
 
 ![image](https://user-images.githubusercontent.com/78100436/177155294-92c8bcf2-5d45-4843-80aa-b9e924664837.png)
+
+install the vscode extension
+
+![image](https://user-images.githubusercontent.com/78100436/177155945-1ae160a7-b906-40c5-9359-18d0ab0e16de.png)
+
 
 
 
