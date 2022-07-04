@@ -69,4 +69,8 @@ In this file we can configure any rule we want. In the example we are telling pr
 }
 ```
 
+To make sure that before commit an archive, the linter and the prettier had been passed, there are several ways. Here we use
+
+`npx mrm lint-staged`
+
 
