@@ -1,18 +1,21 @@
 > ## ESLint
+`yarn add eslint -D #or npm install eslint -D`
+`npx eslint --init`
+
 
 conf goes here
 
-
+* This rule is going to deactivate all prettier rules that are gonna cause conflict with the linter:
 `yarn add eslint-config-prettier -D`
-* This rule is going to deactivate all prettier rules that are gonna cause conflict with the linter.
+
 
 ***
 > ## Prettier
 `yarn add prettier`
 
-Añadimos carpeta .prettierignore con .next as a value, tha twill ignore the next folder, in order to not check it all the time we want to check errors with `npm prettier . --check`.
+Add the .prettierignore folder with `.next` as a value, that will ignore the next folder, in order to not check it all the time we want to check errors with `npm prettier . --check`.
 After the check we can fix the errors with `npm prettier . --write`.
-Prettier is already working now, but, let's go one step farther and configure it cleanner. 
+Prettier is already working now, but, let's go one step farther and configure it cleaner. 
 For that we go to Prettier extension in vscode and install it
 
 ![image](https://user-images.githubusercontent.com/78100436/177150748-25ae1607-b8c1-4418-914a-061ec95c6990.png)
