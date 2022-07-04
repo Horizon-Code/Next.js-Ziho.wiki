@@ -31,4 +31,12 @@ Make sure the version with more downloads is installed!
     },
 ```
 
+* .prettierrc.json:
+In this file we can configure any rule we want. In the example we are telling prettier that when a semicolon is written,automatically delete it.
+```
+{
+    "semi": false
+}
+```
+
 
