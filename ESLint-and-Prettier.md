@@ -21,7 +21,7 @@ For that we go to Prettier extension in vscode and install it
 Make sure the version with more downloads is installed!
 
 From here in:
-* settings.json
+* settings.json:
 ```
     "editor.defaultFormatter": "esbenp.prettier-vscode",
     "[javascript]": {
