@@ -10,8 +10,25 @@ conf goes here
 > ## Prettier
 `yarn add prettier`
 
-Añadimos carpeta .prettierignore con .next as a value, thatwill ignore the next folder, in order to not check it all the time we want to check errors with `npm prettier . --check`.
+Añadimos carpeta .prettierignore con .next as a value, tha twill ignore the next folder, in order to not check it all the time we want to check errors with `npm prettier . --check`.
 After the check we can fix the errors with `npm prettier . --write`.
+Prettier is already working now, but, let's go one step farther and configure it cleanner. 
+For that we go to Prettier extension in vscode and install it
 
+![image](https://user-images.githubusercontent.com/78100436/177150748-25ae1607-b8c1-4418-914a-061ec95c6990.png)
+
+
+Make sure the version with more downloads is installed!
+
+From here in:
+* settings.json
+```
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "[javascript]": {
+        //"editor.defaultFormater" : "vscode.typescript-language-features",
+        "editor.defaultFormater" : "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+    },
+```
 
 
