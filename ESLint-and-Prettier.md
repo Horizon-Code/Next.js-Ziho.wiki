@@ -8,6 +8,7 @@ conf goes here
 
 ***
 > ## Prettier
+* Add prettier `yarn add prettier`
 
 
 
