@@ -11,6 +11,14 @@ install the vscode extension
 
 ![image](https://user-images.githubusercontent.com/78100436/177155945-1ae160a7-b906-40c5-9359-18d0ab0e16de.png)
 
+Check all errors with:
+
+`npx eslint .`
+
+Fix as many errors as posible with:
+
+`npx eslint . --fix`
+
 
 
 
