@@ -19,13 +19,21 @@ Fix as many errors as posible with:
 
 `npx eslint . --fix`
 
+Configure it the rules in eslintrc.js:
+
+![image](https://user-images.githubusercontent.com/78100436/177157281-9c693ff5-28e1-4dc5-ae0f-b30d68544c49.png)
+
+In the example we are deactivating some rules. 
+Rules can take 3 different status : 'on','off' and 'warning' 
 
 
-
-conf goes here
-
-* This rule is going to deactivate all prettier rules that are gonna cause conflict with the linter:
+* This rule is going to deactivate all linter formatting rules that are gonna cause conflict with the prettier   :
 `yarn add eslint-config-prettier -D`
+after install it we add it at the end
+
+![image](https://user-images.githubusercontent.com/78100436/177193173-8f6788bc-6929-4c68-a20e-4bd589f9d062.png)
+
+
 
 
 ***
