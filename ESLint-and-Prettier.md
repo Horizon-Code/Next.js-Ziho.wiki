@@ -1,5 +1,6 @@
 > ## ESLint
 `yarn add eslint -D #or npm install eslint -D`
+
 `npx eslint --init`
 
 
