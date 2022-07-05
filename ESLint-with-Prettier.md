@@ -19,7 +19,7 @@ Fix as many errors as posible with:
 
 `npx eslint . --fix`
 
-Configure it the rules in eslintrc.js:
+Configure the rules in eslintrc.js:
 
 ![image](https://user-images.githubusercontent.com/78100436/177157281-9c693ff5-28e1-4dc5-ae0f-b30d68544c49.png)
 
