@@ -41,7 +41,7 @@ after install it we add it at the end
 `yarn add prettier`
 
 Add the .prettierignore folder with `.next` as a value, that will ignore the next folder, in order to not check it all the time we want to check errors with `npm prettier . --check`.
-After the check we can fix the errors with `npm prettier . --write`.
+After the check we can fix the errors with `npm prettier . --write` or npm prettier --write .   one of those xD
 Prettier is already working now, but, let's go one step farther and configure it cleaner. 
 For that we go to Prettier extension in vscode and install it
 
